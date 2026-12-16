@@ -71,4 +71,42 @@
   toggle.addEventListener('click',function(){var o=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',o);});
   document.querySelectorAll('#navLinks a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');});});
   document.getElementById('year').textContent=new Date().getFullYear();
+
+  // Carrusel destacado de la portada
+  (function(){
+    var root=document.getElementById('featured');
+    if(!root) return;
+    var slides=[].slice.call(root.querySelectorAll('.featured-slide'));
+    var dots=[].slice.call(root.querySelectorAll('.featured-dot'));
+    var reduce=window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var cur=0, timer=null, paused=false, DELAY=4500;
+    function load(i){
+      var im=slides[i] && slides[i].querySelector('img[data-src]');
+      if(im){ im.src=im.getAttribute('data-src'); im.removeAttribute('data-src'); }
+    }
+    function go(n){
+      n=(n+slides.length)%slides.length;
+      load(n); load((n+1)%slides.length);
+      slides.forEach(function(s,k){ s.classList.toggle('is-active',k===n); s.setAttribute('aria-hidden',k===n?'false':'true'); });
+      dots.forEach(function(d,k){ d.classList.toggle('is-active',k===n); d.setAttribute('aria-selected',k===n?'true':'false'); });
+      cur=n;
+    }
+    function stop(){ if(timer){ clearInterval(timer); timer=null; } }
+    function start(){ stop(); if(reduce||paused||document.hidden) return; timer=setInterval(function(){ go(cur+1); }, DELAY); }
+    dots.forEach(function(d,k){ d.addEventListener('click',function(){ go(k); start(); }); });
+    var prev=root.querySelector('.featured-arrow.prev'), next=root.querySelector('.featured-arrow.next');
+    if(prev) prev.addEventListener('click',function(){ go(cur-1); start(); });
+    if(next) next.addEventListener('click',function(){ go(cur+1); start(); });
+    root.addEventListener('mouseenter',function(){ paused=true; stop(); });
+    root.addEventListener('mouseleave',function(){ paused=false; start(); });
+    root.addEventListener('focusin',function(){ paused=true; stop(); });
+    root.addEventListener('focusout',function(e){ if(!root.contains(e.relatedTarget)){ paused=false; start(); } });
+    root.addEventListener('keydown',function(e){ if(e.key==='ArrowLeft'){ go(cur-1); start(); } if(e.key==='ArrowRight'){ go(cur+1); start(); } });
+    document.addEventListener('visibilitychange',function(){ if(document.hidden) stop(); else start(); });
+    // precarga diferida del resto de diapositivas
+    var preloadRest=function(){ slides.forEach(function(_,k){ load(k); }); };
+    if('requestIdleCallback' in window) requestIdleCallback(preloadRest,{timeout:4000}); else setTimeout(preloadRest,2500);
+    load(1);
+    start();
+  })();
 })();

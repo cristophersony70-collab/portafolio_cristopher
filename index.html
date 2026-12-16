@@ -29,11 +29,44 @@
 </header>
 
 <section class="hero" id="inicio">
-  <img class="hero-bg" src="img/sangay-01.jpg" alt="Volcán Sangay al amanecer">
+  <img class="hero-bg" src="img/portada-sangay-erupcion.jpg" alt="Volcán Sangay en erupción de noche, con el cono nevado y estrellas en el cielo">
   <div class="hero-content">
     <p class="eyebrow">Cristopher Cardenas · Fotógrafo y productor visual</p>
     <h1>La realidad también puede ser hermosa</h1>
     <p class="hero-sub">Fotografía y producción visual en Morona Santiago</p>
+    <div class="featured" id="featured" role="region" aria-roledescription="carrusel" aria-label="Fotos destacadas">
+      <div class="featured-frame">
+        <figure class="featured-slide is-active" aria-hidden="false">
+          <img src="img/portada-sangay-erupcion.jpg" alt="Volcán Sangay en erupción de noche, con el cono nevado y estrellas en el cielo" fetchpriority="high">
+          <figcaption>Sangay · Erupción nocturna</figcaption>
+        </figure>
+        <figure class="featured-slide" aria-hidden="true">
+          <img data-src="img/nat-cueva-cascada-01.jpg" alt="Cascada vista desde el interior de una cueva" decoding="async">
+          <figcaption>Naturaleza · Mostrar la realidad</figcaption>
+        </figure>
+        <figure class="featured-slide" aria-hidden="true">
+          <img data-src="img/luna-08.jpg" alt="Luna llena del 18 de agosto de 2024" decoding="async">
+          <figcaption>Lunas 2024 · 18 de agosto</figcaption>
+        </figure>
+        <figure class="featured-slide" aria-hidden="true">
+          <img data-src="img/sangay-03.jpg" alt="Estelas de estrellas sobre el Sangay" decoding="async">
+          <figcaption>Sangay · Estelas de estrellas</figcaption>
+        </figure>
+        <figure class="featured-slide" aria-hidden="true">
+          <img data-src="img/cielo-atardecer-01.jpg" alt="Atardecer con nubes encendidas" decoding="async">
+          <figcaption>Cielos · Atardecer</figcaption>
+        </figure>
+        <button class="featured-arrow prev" type="button" aria-label="Foto anterior">&#8249;</button>
+        <button class="featured-arrow next" type="button" aria-label="Foto siguiente">&#8250;</button>
+      </div>
+      <div class="featured-dots" role="tablist" aria-label="Elegir foto destacada">
+        <button type="button" class="featured-dot is-active" role="tab" aria-selected="true" aria-label="Foto 1: erupción nocturna del Sangay"></button>
+        <button type="button" class="featured-dot" role="tab" aria-selected="false" aria-label="Foto 2: naturaleza"></button>
+        <button type="button" class="featured-dot" role="tab" aria-selected="false" aria-label="Foto 3: Luna llena de agosto de 2024"></button>
+        <button type="button" class="featured-dot" role="tab" aria-selected="false" aria-label="Foto 4: estelas de estrellas sobre el Sangay"></button>
+        <button type="button" class="featured-dot" role="tab" aria-selected="false" aria-label="Foto 5: atardecer"></button>
+      </div>
+    </div>
     <a class="btn" href="#sangay">Descubrir el Sangay</a>
   </div>
   <a class="scroll-hint" href="#sobre" aria-label="Bajar a Sobre mí"></a>
