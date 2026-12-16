@@ -22,12 +22,12 @@ jobs:
       - name: Decodificar imágenes
         run: |
           mkdir -p img
+          shopt -s nullglob
           for f in _b64/*.jpg.b64; do
             name=$(basename "$f" .b64)
             base64 -d "$f" > "img/$name"
           done
           ls -la img
-          sha256sum img/*.jpg
       - name: Guardar imágenes decodificadas en main
         run: |
           git config user.name "github-actions[bot]"

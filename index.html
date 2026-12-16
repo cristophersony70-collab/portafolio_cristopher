@@ -3,15 +3,26 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cristopher Cardenas · Fotógrafo y productor audiovisual</title>
-<meta name="description" content="Portafolio de Cristopher Cardenas, fotógrafo y productor audiovisual de Macas, Ecuador.">
+<title>Cristopher Cardenas · Fotografía y producción visual</title>
+<meta name="description" content="Portafolio de Cristopher Cardenas, fotógrafo y productor visual de Macas, Ecuador. Naturaleza, el volcán Sangay, las lunas de 2024, paisajes aéreos, agua, cielos y montañas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="nav">
+<header class="nav" id="nav">
   <a class="brand" href="#inicio">Cristopher Cardenas</a>
-  <nav>
-    <a href="#proyectos">Proyectos</a>
+  <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
+  <nav id="navLinks">
+    <a href="#sobre">Sobre mí</a>
+    <a href="#naturaleza">Naturaleza</a>
+    <a href="#sangay">Sangay</a>
+    <a href="#lunas">Lunas 2024</a>
+    <a href="#aereas">Aéreas</a>
+    <a href="#agua">Agua</a>
+    <a href="#cielos">Cielos</a>
+    <a href="#montanas">Montañas</a>
     <a href="#galeria">Galería</a>
     <a href="#contacto">Contacto</a>
   </nav>
@@ -20,62 +31,450 @@
 <section class="hero" id="inicio">
   <img class="hero-bg" src="img/sangay-01.jpg" alt="Volcán Sangay al amanecer">
   <div class="hero-content">
-    <h1>Cristopher Cardenas</h1>
-    <p>Fotógrafo de paisajes y productor audiovisual · Macas, Ecuador</p>
-    <a class="btn" href="#proyectos">Ver proyectos</a>
+    <p class="eyebrow">Cristopher Cardenas · Fotógrafo y productor visual</p>
+    <h1>La realidad también puede ser hermosa</h1>
+    <p class="hero-sub">Fotografía y producción visual en Morona Santiago</p>
+    <a class="btn" href="#sangay">Descubrir el Sangay</a>
   </div>
+  <a class="scroll-hint" href="#sobre" aria-label="Bajar a Sobre mí"></a>
 </section>
 
 <main>
-  <section id="proyectos" class="section">
-    <h2>Proyecto destacado</h2>
-    <div class="projects">
-      <article class="card">
-        <img src="img/sangay-06.jpg" alt="Volcán Sangay al atardecer" loading="lazy">
-        <div class="card-body">
-          <h3>Volcán Sangay</h3>
-          <p>Proyecto personal de fotografía de paisajes: amaneceres, atardeceres, erupciones nocturnas y cielos estrellados con el volcán Sangay como protagonista.</p>
+  <!-- SOBRE MÍ -->
+  <section id="sobre" class="section about">
+    <div class="about-text">
+      <p class="eyebrow">Sobre mí</p>
+      <h2>Mostrar la realidad tal como es</h2>
+      <p>Soy Cristopher Cardenas, fotógrafo y productor visual de Macas, Ecuador. Mi trabajo nace de la observación paciente del paisaje: la luz que cambia sobre las montañas, la niebla que baja por la selva y el cielo que se transforma al amanecer y al atardecer.</p>
+      <p>El volcán Sangay es el centro de mi trabajo. Lo he fotografiado en erupción, bajo las estrellas, entre nubes y con la primera y la última luz del día. Junto a él registro la naturaleza, las lunas, los ríos y lagunas, y las vistas aéreas que solo el dron permite.</p>
+      <p class="about-sign">Fotografía de paisajes · Producción visual · Fotografía con dron</p>
+    </div>
+    <figure class="about-photo">
+      <img src="img/sangay-04.jpg" alt="El Sangay sobre las nubes, Alto Upano" loading="lazy">
+      <figcaption>El Sangay sobre las nubes, Alto Upano</figcaption>
+    </figure>
+  </section>
+
+  <!-- NATURALEZA -->
+  <section id="naturaleza" class="segment">
+    <header class="seg-hero" style="--pos:center 55%">
+      <img src="img/nat-selva-01.jpg" alt="Interior de la selva" loading="lazy">
+      <div class="seg-title">
+        <p class="eyebrow">Segmento</p>
+        <h2>Naturaleza</h2>
+        <p class="seg-sub">Mostrar la realidad</p>
+      </div>
+    </header>
+    <div class="seg-body">
+      <div class="seg-intro">
+        <div>
+          <p>Para mí, la naturaleza es mostrar la realidad: el agua que cae, la selva que respira, la luz que atraviesa las nubes. No busco transformar lo que veo, sino ordenar la mirada para que la escena se lea con claridad.</p>
+          <p>La composición es ese orden. La <strong>regla de los tercios</strong> sitúa el horizonte o el sujeto lejos del centro para dar equilibrio y movimiento. Las <strong>líneas guía</strong> —un cauce, un sendero, la caída de una cascada— conducen la mirada hacia dentro de la imagen. El <strong>primer plano</strong> aporta profundidad y una sensación de estar allí. Y la <strong>luz natural</strong>, sobre todo en la <strong>hora dorada</strong> del amanecer y el atardecer, da calidez, sombras largas y volumen al paisaje.</p>
         </div>
-      </article>
+        <aside class="science">
+          <p class="science-label">La ciencia detrás</p>
+          <p>El azul del cielo y los tonos cálidos del atardecer tienen un mismo origen: la dispersión de Rayleigh. Las moléculas del aire desvían sobre todo la luz azul; cuando el sol está bajo, su luz atraviesa más atmósfera y llega a nosotros sin buena parte de ese azul, teñida de naranja y rojo.</p>
+          <p>Otras veces la luz se separa en colores. En el arcoíris, cada gota de lluvia refracta y refleja la luz del sol y la descompone. Cuando el sol entra entre las nubes, sus rayos se vuelven visibles al iluminar la humedad y el polvo del aire. Y la niebla o la bruma actúan como un difusor enorme: suavizan las sombras y desvanecen lo lejano, capa tras capa.</p>
+        </aside>
+      </div>
+
+      <div class="feature">
+        <figure class="lb-item" data-cat="naturaleza" data-caption="Rayos crepusculares sobre el paisaje">
+          <img src="img/nat-rayos-01.jpg" alt="Rayos crepusculares sobre el paisaje" loading="lazy">
+        </figure>
+        <div class="feature-text">
+          <p class="feature-kicker">Rayos crepusculares</p>
+          <h3>La luz que se hace visible</h3>
+          <p>Cuando el sol queda detrás de las nubes o de una montaña, su luz pasa por los huecos y se vuelve visible al chocar con la humedad y las partículas del aire. Los rayos parecen abrirse en abanico por la perspectiva, aunque en realidad son casi paralelos.</p>
+          <aside class="science science-sm">
+            <p class="science-label">La ciencia detrás</p>
+            <p>Estos haces se llaman rayos crepusculares. No es la luz la que se curva: es la perspectiva la que los hace converger hacia el sol, igual que los rieles de una vía parecen juntarse a lo lejos.</p>
+          </aside>
+        </div>
+      </div>
+
+      <div class="mosaic">
+        <figure class="lb-item tall" data-cat="naturaleza" data-caption="Cascada entre la vegetación">
+          <img src="img/nat-cascada-01.jpg" alt="Cascada entre la vegetación" loading="lazy">
+          <figcaption>Cascada entre la vegetación</figcaption>
+        </figure>
+        <figure class="lb-item" data-cat="naturaleza" data-caption="Cascada desde el interior de una cueva">
+          <img src="img/nat-cueva-cascada-01.jpg" alt="Cascada vista desde el interior de una cueva" loading="lazy">
+          <figcaption>Cascada desde el interior de una cueva</figcaption>
+        </figure>
+        <figure class="lb-item tall" data-cat="naturaleza" data-caption="Cascada escalonada sobre la roca">
+          <img src="img/nat-cascada-02.jpg" alt="Cascada escalonada sobre la roca" loading="lazy">
+          <figcaption>Cascada escalonada sobre la roca</figcaption>
+        </figure>
+        <figure class="lb-item" data-cat="naturaleza" data-caption="Arcoíris sobre el valle">
+          <img src="img/nat-arcoiris-01.jpg" alt="Arcoíris sobre el valle" loading="lazy">
+          <figcaption>Arcoíris sobre el valle
+            <span class="cap-science"><em>La ciencia detrás:</em> cada gota de lluvia descompone la luz del sol en sus colores; el arco aparece siempre en el lado opuesto al sol.</span>
+          </figcaption>
+        </figure>
+        <figure class="lb-item wide" data-cat="naturaleza" data-caption="Interior de la selva">
+          <img src="img/nat-selva-01.jpg" alt="Interior de la selva" loading="lazy">
+          <figcaption>Interior de la selva</figcaption>
+        </figure>
+      </div>
     </div>
   </section>
 
-  <section id="galeria" class="section">
+  <!-- SANGAY -->
+  <section id="sangay" class="segment star">
+    <header class="seg-hero seg-hero-tall" style="--pos:center 45%">
+      <img src="img/sangay-06.jpg" alt="Volcán Sangay al atardecer" loading="lazy">
+      <div class="seg-title">
+        <p class="eyebrow">Proyecto destacado</p>
+        <h2>Volcán Sangay</h2>
+        <p class="seg-sub">El centro de mi trabajo</p>
+      </div>
+    </header>
+    <div class="seg-body">
+      <div class="seg-intro">
+        <div>
+          <p>El Sangay es mi proyecto personal de fotografía de paisajes y el eje de mi trabajo. Lo sigo en sus distintos momentos: amaneceres y atardeceres, erupciones nocturnas, la fumarola sobre la cumbre, los cielos estrellados y las estelas de estrellas sobre el volcán.</p>
+          <p>Cada salida es una espera: por la luz, por una ventana entre las nubes, por el instante en que el volcán se muestra. El resultado es un retrato continuo de un paisaje vivo.</p>
+        </div>
+        <aside class="science">
+          <p class="science-label">La ciencia detrás</p>
+          <p>Al amanecer y al atardecer, cuando el sol está bajo, a veces solo la cumbre recibe su luz mientras el valle permanece en sombra. Es el resplandor alpino, o <em>alpenglow</em>: la curvatura de la Tierra deja las zonas bajas fuera del alcance de los rayos directos, y la luz que llega a lo alto, después de cruzar mucha atmósfera, tiñe la cima de rosa y naranja.</p>
+          <p>De noche, la lava incandescente de una erupción brilla con luz propia, y el resplandor rojizo del cráter contrasta con el azul frío del cielo nocturno. En las noches despejadas, una exposición larga convierte el movimiento aparente de las estrellas —causado por la rotación de la Tierra— en arcos de luz alrededor del polo celeste.</p>
+        </aside>
+      </div>
+
+      <figure class="fullbleed lb-item" data-cat="sangay" data-caption="Estelas de estrellas sobre el Sangay, Alto Upano">
+        <img src="img/sangay-03.jpg" alt="Estelas de estrellas sobre el Sangay" loading="lazy">
+        <figcaption>
+          <span>Estelas de estrellas sobre el Sangay, Alto Upano</span>
+          <span class="cap-science"><em>La ciencia detrás:</em> la Tierra gira y las estrellas parecen moverse en círculos alrededor del polo celeste; una exposición larga registra ese recorrido como arcos de luz.</span>
+        </figcaption>
+      </figure>
+
+      <div class="mosaic mosaic-sangay">
+        <figure class="lb-item" data-cat="sangay" data-caption="Volcán Sangay al amanecer">
+          <img src="img/sangay-01.jpg" alt="Volcán Sangay al amanecer" loading="lazy">
+          <figcaption>Volcán Sangay al amanecer</figcaption>
+        </figure>
+        <figure class="lb-item" data-cat="sangay" data-caption="Erupción nocturna del volcán Sangay">
+          <img src="img/sangay-02.jpg" alt="Erupción nocturna del volcán Sangay" loading="lazy">
+          <figcaption>Erupción nocturna del volcán Sangay</figcaption>
+        </figure>
+        <figure class="lb-item tall" data-cat="sangay" data-caption="El Sangay sobre las nubes, Alto Upano">
+          <img src="img/sangay-04.jpg" alt="El Sangay sobre las nubes" loading="lazy">
+          <figcaption>El Sangay sobre las nubes, Alto Upano</figcaption>
+        </figure>
+        <figure class="lb-item tall" data-cat="sangay" data-caption="Amanecer nublado frente al Sangay">
+          <img src="img/sangay-05.jpg" alt="Amanecer nublado frente al Sangay" loading="lazy">
+          <figcaption>Amanecer nublado frente al Sangay</figcaption>
+        </figure>
+        <figure class="lb-item" data-cat="sangay" data-caption="Volcán Sangay al atardecer">
+          <img src="img/sangay-06.jpg" alt="Volcán Sangay al atardecer" loading="lazy">
+          <figcaption>Volcán Sangay al atardecer</figcaption>
+        </figure>
+        <figure class="lb-item tall" data-cat="sangay" data-caption="El Sangay en erupción bajo las estrellas">
+          <img src="img/sangay-07.jpg" alt="El Sangay en erupción bajo las estrellas" loading="lazy">
+          <figcaption>El Sangay en erupción bajo las estrellas</figcaption>
+        </figure>
+        <figure class="lb-item tall" data-cat="sangay" data-caption="Erupción del Sangay en la noche">
+          <img src="img/sangay-08.jpg" alt="Erupción del Sangay en la noche" loading="lazy">
+          <figcaption>Erupción del Sangay en la noche</figcaption>
+        </figure>
+        <figure class="lb-item" data-cat="sangay" data-caption="El Sangay y su fumarola al amanecer">
+          <img src="img/sangay-09.jpg" alt="El Sangay y su fumarola al amanecer" loading="lazy">
+          <figcaption>El Sangay y su fumarola al amanecer
+            <span class="cap-science"><em>La ciencia detrás:</em> con el sol bajo, la cumbre puede quedar iluminada mientras la base sigue en sombra: el resplandor alpino.</span>
+          </figcaption>
+        </figure>
+        <figure class="lb-item" data-cat="sangay" data-caption="Silueta dorada del Sangay al atardecer">
+          <img src="img/sangay-10.jpg" alt="Silueta dorada del Sangay al atardecer" loading="lazy">
+          <figcaption>Silueta dorada del Sangay al atardecer</figcaption>
+        </figure>
+        <figure class="lb-item" data-cat="sangay" data-caption="Lava incandescente en la erupción del Sangay">
+          <img src="img/sangay-11.jpg" alt="Lava incandescente en la erupción del Sangay" loading="lazy">
+          <figcaption>Lava incandescente en la erupción del Sangay</figcaption>
+        </figure>
+        <figure class="lb-item wide" data-cat="sangay" data-caption="El Sangay bajo un cielo violeta al anochecer">
+          <img src="img/sangay-12.jpg" alt="El Sangay bajo un cielo violeta al anochecer" loading="lazy">
+          <figcaption>El Sangay bajo un cielo violeta al anochecer</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- LUNAS 2024 -->
+  <section id="lunas" class="segment dark">
+    <header class="seg-hero" style="--pos:center center">
+      <img src="img/luna-08.jpg" alt="Luna llena de agosto de 2024" loading="lazy">
+      <div class="seg-title">
+        <p class="eyebrow">Serie</p>
+        <h2>Lunas 2024</h2>
+        <p class="seg-sub">Un año siguiendo a la Luna</p>
+      </div>
+    </header>
+    <div class="seg-body">
+      <div class="seg-intro">
+        <div>
+          <p>Durante 2024 seguí a la Luna mes a mes: llena, creciente, menguante, entre nubes, junto a las estrellas o sobre el paisaje nocturno. La serie está ordenada por fecha, tomada de los datos de cada archivo o del nombre de su carpeta.</p>
+        </div>
+        <aside class="science">
+          <p class="science-label">La ciencia detrás</p>
+          <p>La Luna no emite luz: refleja la del Sol. Mientras orbita la Tierra, cambia la parte iluminada que vemos, y así nacen sus fases, de la luna nueva a la llena y de regreso. Cada noche aparece un poco más tarde y recorre el cielo de este a oeste, un movimiento aparente que en realidad produce la rotación de la Tierra.</p>
+          <p>Cerca del horizonte suele verse más grande —una ilusión de percepción— y más cálida, anaranjada o dorada. Allí su luz atraviesa mucha más atmósfera, que dispersa sobre todo los tonos azules y deja pasar los cálidos.</p>
+        </aside>
+      </div>
+
+      <div class="moon-grid">
+        <figure class="lb-item moon" data-cat="lunas" data-caption="Luna llena · Enero 2024">
+          <img src="img/luna-01.jpg" alt="Luna llena de enero de 2024" loading="lazy">
+          <figcaption><span class="moon-date">Enero 2024</span>Luna llena</figcaption>
+        </figure>
+        <figure class="lb-item moon" data-cat="lunas" data-caption="Luna entre nubes · 23 de febrero de 2024">
+          <img src="img/luna-02.jpg" alt="Luna entre nubes, febrero de 2024" loading="lazy">
+          <figcaption><span class="moon-date">23 de febrero de 2024</span>Luna entre nubes</figcaption>
+        </figure>
+        <figure class="lb-item moon" data-cat="lunas" data-caption="Luna entre nubes · 24 de marzo de 2024">
+          <img src="img/luna-03.jpg" alt="Luna entre nubes, marzo de 2024" loading="lazy">
+          <figcaption><span class="moon-date">24 de marzo de 2024</span>Luna entre nubes</figcaption>
+        </figure>
+        <figure class="lb-item moon" data-cat="lunas" data-caption="Luna llena entre nubes · 25 de abril de 2024">
+          <img src="img/luna-04.jpg" alt="Luna llena entre nubes, abril de 2024" loading="lazy">
+          <figcaption><span class="moon-date">25 de abril de 2024</span>Luna llena entre nubes</figcaption>
+        </figure>
+        <figure class="lb-item moon portrait" data-cat="lunas" data-caption="Luna cuarto creciente · 12 de mayo de 2024">
+          <img src="img/luna-05.jpg" alt="Luna cuarto creciente, mayo de 2024" loading="lazy">
+          <figcaption><span class="moon-date">12 de mayo de 2024</span>Luna cuarto creciente</figcaption>
+        </figure>
+        <figure class="lb-item moon" data-cat="lunas" data-caption="Luna creciente · Junio 2024">
+          <img src="img/luna-06.jpg" alt="Luna creciente, junio de 2024" loading="lazy">
+          <figcaption><span class="moon-date">Junio 2024</span>Luna creciente</figcaption>
+        </figure>
+        <figure class="lb-item moon" data-cat="lunas" data-caption="Luna menguante · 23 de junio de 2024">
+          <img src="img/luna-07.jpg" alt="Luna menguante, junio de 2024" loading="lazy">
+          <figcaption><span class="moon-date">23 de junio de 2024</span>Luna menguante</figcaption>
+        </figure>
+        <figure class="lb-item moon" data-cat="lunas" data-caption="Luna llena · 18 de agosto de 2024">
+          <img src="img/luna-08.jpg" alt="Luna llena, agosto de 2024" loading="lazy">
+          <figcaption><span class="moon-date">18 de agosto de 2024</span>Luna llena</figcaption>
+        </figure>
+        <figure class="lb-item moon" data-cat="lunas" data-caption="Luna llena · 18 de septiembre de 2024">
+          <img src="img/luna-09.jpg" alt="Luna llena, septiembre de 2024" loading="lazy">
+          <figcaption><span class="moon-date">18 de septiembre de 2024</span>Luna llena</figcaption>
+        </figure>
+        <figure class="lb-item moon" data-cat="lunas" data-caption="La Luna entre nubes de tormenta · 24 de septiembre de 2024">
+          <img src="img/luna-10.jpg" alt="La Luna entre nubes de tormenta, septiembre de 2024" loading="lazy">
+          <figcaption><span class="moon-date">24 de septiembre de 2024</span>La Luna entre nubes de tormenta</figcaption>
+        </figure>
+        <figure class="lb-item moon" data-cat="lunas" data-caption="Luna del Cazador · 17 de octubre de 2024">
+          <img src="img/luna-11.jpg" alt="Luna del Cazador, octubre de 2024" loading="lazy">
+          <figcaption><span class="moon-date">17 de octubre de 2024</span>Luna del Cazador, luna llena</figcaption>
+        </figure>
+        <figure class="lb-item moon" data-cat="lunas" data-caption="Luna del Castor entre nubes · Noviembre 2024">
+          <img src="img/luna-12.jpg" alt="Luna del Castor entre nubes, noviembre de 2024" loading="lazy">
+          <figcaption><span class="moon-date">Noviembre 2024</span>Luna del Castor entre nubes</figcaption>
+        </figure>
+        <figure class="lb-item moon" data-cat="lunas" data-caption="Luna llena · Diciembre 2024">
+          <img src="img/luna-13.jpg" alt="Luna llena, diciembre de 2024" loading="lazy">
+          <figcaption><span class="moon-date">Diciembre 2024</span>Luna llena</figcaption>
+        </figure>
+      </div>
+      <aside class="science science-band">
+        <p class="science-label">La ciencia detrás</p>
+        <p>Las fases no son sombras de la Tierra —eso ocurre solo en un eclipse lunar—, sino la parte del hemisferio iluminado de la Luna que alcanzamos a ver desde aquí. Cuando la Luna está cerca del horizonte, la miramos junto a montañas, árboles o edificios, y esa comparación hace que parezca mayor de lo que es.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- AÉREAS -->
+  <section id="aereas" class="segment">
+    <header class="seg-hero" style="--pos:center center">
+      <img src="img/drone-01.jpg" alt="Río entre la selva visto desde dron" loading="lazy">
+      <div class="seg-title">
+        <p class="eyebrow">Segmento</p>
+        <h2>Aéreas</h2>
+        <p class="seg-sub">El paisaje desde el dron</p>
+      </div>
+    </header>
+    <div class="seg-body">
+      <div class="seg-intro single">
+        <p>Desde el aire, los ríos, cañones y grietas dibujan formas que desde el suelo no se perciben. El dron me permite leer el paisaje como un mapa vivo, con sus líneas, texturas y colores.</p>
+      </div>
+      <div class="mosaic mosaic-3">
+        <figure class="lb-item" data-cat="aereas" data-caption="Río entre la selva, vista de dron (Abanico)">
+          <img src="img/drone-01.jpg" alt="Río entre la selva visto desde dron" loading="lazy">
+          <figcaption>Río entre la selva, vista de dron (Abanico)</figcaption>
+        </figure>
+        <figure class="lb-item" data-cat="aereas" data-caption="Cañón y aguas turquesa, vista de dron (Abanico)">
+          <img src="img/drone-02.jpg" alt="Cañón con aguas turquesa visto desde dron" loading="lazy">
+          <figcaption>Cañón y aguas turquesa, vista de dron (Abanico)</figcaption>
+        </figure>
+        <figure class="lb-item" data-cat="aereas" data-caption="Grieta entre la vegetación, vista de dron (Abanico)">
+          <img src="img/drone-03.jpg" alt="Grieta entre la vegetación vista desde dron" loading="lazy">
+          <figcaption>Grieta entre la vegetación, vista de dron (Abanico)</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- AGUA -->
+  <section id="agua" class="segment">
+    <header class="seg-hero" style="--pos:center 50%">
+      <img src="img/agua-laguna-01.jpg" alt="Laguna rodeada de montañas verdes" loading="lazy">
+      <div class="seg-title">
+        <p class="eyebrow">Segmento</p>
+        <h2>Agua</h2>
+        <p class="seg-sub">Ríos, lagunas y reflejos</p>
+      </div>
+    </header>
+    <div class="seg-body">
+      <div class="seg-intro single">
+        <p>El agua quieta funciona como un espejo: duplica montañas y cielo, y convierte el paisaje en una composición simétrica. En movimiento, marca el camino del río y da ritmo a la imagen.</p>
+      </div>
+      <div class="mosaic mosaic-3">
+        <figure class="lb-item" data-cat="agua" data-caption="Laguna rodeada de montañas verdes">
+          <img src="img/agua-laguna-01.jpg" alt="Laguna rodeada de montañas verdes" loading="lazy">
+          <figcaption>Laguna rodeada de montañas verdes</figcaption>
+        </figure>
+        <figure class="lb-item" data-cat="agua" data-caption="Laguna entre montañas">
+          <img src="img/laguna-01.jpg" alt="Laguna entre montañas" loading="lazy">
+          <figcaption>Laguna entre montañas</figcaption>
+        </figure>
+        <figure class="lb-item" data-cat="agua" data-caption="Reflejos en la laguna">
+          <img src="img/laguna-02.jpg" alt="Reflejos en la laguna" loading="lazy">
+          <figcaption>Reflejos en la laguna</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- CIELOS -->
+  <section id="cielos" class="segment">
+    <header class="seg-hero" style="--pos:center 40%">
+      <img src="img/cielo-atardecer-01.jpg" alt="Atardecer con nubes encendidas" loading="lazy">
+      <div class="seg-title">
+        <p class="eyebrow">Segmento</p>
+        <h2>Cielos</h2>
+        <p class="seg-sub">Amaneceres, atardeceres, tormentas y estrellas</p>
+      </div>
+    </header>
+    <div class="seg-body">
+      <div class="seg-intro single">
+        <p>El cielo nunca se repite. Nubes encendidas al atardecer, tormentas eléctricas en la noche, la luna velada por las nubes y campos de estrellas: cada fotografía es un instante irrepetible de luz.</p>
+      </div>
+      <div class="mosaic mosaic-3">
+        <figure class="lb-item" data-cat="cielos" data-caption="Atardecer con nubes encendidas">
+          <img src="img/atardecer-01.jpg" alt="Atardecer con nubes encendidas" loading="lazy">
+          <figcaption>Atardecer con nubes encendidas</figcaption>
+        </figure>
+        <figure class="lb-item" data-cat="cielos" data-caption="Nubes al atardecer sobre el paisaje">
+          <img src="img/cielo-atardecer-01.jpg" alt="Nubes al atardecer sobre el paisaje" loading="lazy">
+          <figcaption>Nubes al atardecer sobre el paisaje</figcaption>
+        </figure>
+        <figure class="lb-item" data-cat="cielos" data-caption="Líneas de nubes al atardecer sobre las montañas">
+          <img src="img/cielo-lineas-01.jpg" alt="Líneas de nubes al atardecer sobre las montañas" loading="lazy">
+          <figcaption>Líneas de nubes al atardecer sobre las montañas</figcaption>
+        </figure>
+        <figure class="lb-item" data-cat="cielos" data-caption="Rayos de sol entre las nubes">
+          <img src="img/cielo-apolo-01.jpg" alt="Rayos de sol entre las nubes" loading="lazy">
+          <figcaption>Rayos de sol entre las nubes</figcaption>
+        </figure>
+        <figure class="lb-item" data-cat="cielos" data-caption="Tormenta eléctrica en la noche">
+          <img src="img/cielo-tormenta-01.jpg" alt="Tormenta eléctrica en la noche" loading="lazy">
+          <figcaption>Tormenta eléctrica en la noche</figcaption>
+        </figure>
+        <figure class="lb-item" data-cat="cielos" data-caption="Estelas de estrellas en la noche">
+          <img src="img/cielo-estrellas-01.jpg" alt="Estelas de estrellas en la noche" loading="lazy">
+          <figcaption>Estelas de estrellas en la noche</figcaption>
+        </figure>
+        <figure class="lb-item" data-cat="cielos" data-caption="La luna entre nubes y la luz de la noche">
+          <img src="img/cielo-crepusculo-01.jpg" alt="La luna entre nubes en la noche" loading="lazy">
+          <figcaption>La luna entre nubes y la luz de la noche</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- MONTAÑAS -->
+  <section id="montanas" class="segment">
+    <header class="seg-hero" style="--pos:center 50%">
+      <img src="img/montana-04.jpg" alt="Montañas del Alto Upano entre la niebla" loading="lazy">
+      <div class="seg-title">
+        <p class="eyebrow">Segmento</p>
+        <h2>Montañas</h2>
+        <p class="seg-sub">Cordilleras, cerros y niebla</p>
+      </div>
+    </header>
+    <div class="seg-body">
+      <div class="seg-intro single">
+        <p>Las montañas se ordenan en capas: cada cordillera, un poco más lejana y más clara, marca la profundidad del paisaje. La niebla y las nubes acentúan esa distancia y dan a la escena una calma particular.</p>
+      </div>
+      <div class="mosaic mosaic-3">
+        <figure class="lb-item" data-cat="montanas" data-caption="Montañas del Alto Upano entre la niebla">
+          <img src="img/montana-04.jpg" alt="Montañas del Alto Upano entre la niebla" loading="lazy">
+          <figcaption>Montañas del Alto Upano entre la niebla</figcaption>
+        </figure>
+        <figure class="lb-item" data-cat="montanas" data-caption="Montañas verdes de la Amazonía">
+          <img src="img/montana-01.jpg" alt="Montañas verdes" loading="lazy">
+          <figcaption>Montañas verdes de la Amazonía</figcaption>
+        </figure>
+        <figure class="lb-item" data-cat="montanas" data-caption="Cordillera entre nubes">
+          <img src="img/selva-01.jpg" alt="Cordillera entre nubes" loading="lazy">
+          <figcaption>Cordillera entre nubes</figcaption>
+        </figure>
+        <figure class="lb-item" data-cat="montanas" data-caption="Cerro Pan de Azúcar">
+          <img src="img/pan-de-azucar-01.jpg" alt="Cerro Pan de Azúcar" loading="lazy">
+          <figcaption>Cerro Pan de Azúcar</figcaption>
+        </figure>
+        <figure class="lb-item" data-cat="montanas" data-caption="Cordilleras del Cerro Pan de Azúcar">
+          <img src="img/montana-02.jpg" alt="Cordilleras del Cerro Pan de Azúcar" loading="lazy">
+          <figcaption>Cordilleras del Cerro Pan de Azúcar</figcaption>
+        </figure>
+        <figure class="lb-item" data-cat="montanas" data-caption="Montaña entre la vegetación">
+          <img src="img/montana-03.jpg" alt="Montaña entre la vegetación" loading="lazy">
+          <figcaption>Montaña entre la vegetación</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERÍA -->
+  <section id="galeria" class="section gallery-section">
+    <p class="eyebrow">Archivo</p>
     <h2>Galería</h2>
-    <div class="gallery" id="gallery">
-      <figure data-caption="Volcán Sangay al amanecer"><img src="img/sangay-01.jpg" alt="Volcán Sangay al amanecer" loading="lazy"></figure>
-      <figure data-caption="Erupción nocturna del volcán Sangay"><img src="img/sangay-02.jpg" alt="Erupción nocturna del volcán Sangay" loading="lazy"></figure>
-      <figure data-caption="Volcán Sangay al atardecer"><img src="img/sangay-06.jpg" alt="Volcán Sangay al atardecer" loading="lazy"></figure>
-      <figure data-caption="Estelas de estrellas sobre el Sangay, Alto Upano"><img src="img/sangay-03.jpg" alt="Estelas de estrellas sobre el Sangay" loading="lazy"></figure>
-      <figure data-caption="El Sangay sobre las nubes, Alto Upano"><img src="img/sangay-04.jpg" alt="El Sangay sobre las nubes" loading="lazy"></figure>
-      <figure data-caption="Amanecer nublado frente al Sangay"><img src="img/sangay-05.jpg" alt="Amanecer nublado frente al Sangay" loading="lazy"></figure>
-      <figure data-caption="Río entre la selva, vista de dron (Abanico)"><img src="img/drone-01.jpg" alt="Río entre la selva visto desde dron" loading="lazy"></figure>
-      <figure data-caption="Cañón y aguas turquesa, vista de dron (Abanico)"><img src="img/drone-02.jpg" alt="Cañón con aguas turquesa visto desde dron" loading="lazy"></figure>
-      <figure data-caption="Grieta entre la vegetación, vista de dron (Abanico)"><img src="img/drone-03.jpg" alt="Grieta entre la vegetación vista desde dron" loading="lazy"></figure>
-      <figure data-caption="Laguna entre montañas"><img src="img/laguna-01.jpg" alt="Laguna entre montañas" loading="lazy"></figure>
-      <figure data-caption="Reflejos en la laguna"><img src="img/laguna-02.jpg" alt="Reflejos en la laguna" loading="lazy"></figure>
-      <figure data-caption="Atardecer con nubes encendidas"><img src="img/atardecer-01.jpg" alt="Atardecer con nubes encendidas" loading="lazy"></figure>
-      <figure data-caption="Montañas verdes de la Amazonía"><img src="img/montana-01.jpg" alt="Montañas verdes" loading="lazy"></figure>
-      <figure data-caption="Cordillera entre nubes"><img src="img/selva-01.jpg" alt="Cordillera entre nubes" loading="lazy"></figure>
-      <figure data-caption="Cerro Pan de Azúcar"><img src="img/pan-de-azucar-01.jpg" alt="Cerro Pan de Azúcar" loading="lazy"></figure>
+    <p class="gallery-lead">Todas las fotografías organizadas por segmento. Toca una imagen para verla en grande.</p>
+    <div class="filters" id="filters" role="tablist" aria-label="Filtrar por segmento">
+      <button class="filter active" data-filter="all">Todas</button>
+      <button class="filter" data-filter="naturaleza">Naturaleza</button>
+      <button class="filter" data-filter="sangay">Sangay</button>
+      <button class="filter" data-filter="lunas">Lunas 2024</button>
+      <button class="filter" data-filter="aereas">Aéreas</button>
+      <button class="filter" data-filter="agua">Agua</button>
+      <button class="filter" data-filter="cielos">Cielos</button>
+      <button class="filter" data-filter="montanas">Montañas</button>
     </div>
+    <div class="gallery" id="gallery"></div>
   </section>
 
+  <!-- CONTACTO -->
   <section id="contacto" class="section contact">
-    <h2>Contacto</h2>
-    <p>¿Tienes un proyecto de fotografía o producción audiovisual? Escríbeme.</p>
-    <ul class="contact-list">
-      <li><strong>Correo:</strong> <span class="placeholder">[correo por completar]</span></li>
-      <li><strong>Teléfono / WhatsApp:</strong> <span class="placeholder">[teléfono por completar]</span></li>
-      <li><strong>Instagram:</strong> <span class="placeholder">[enlace de Instagram por completar]</span></li>
-      <li><strong>Behance:</strong> <span class="placeholder">[enlace de Behance por completar]</span></li>
-    </ul>
-    <p class="location">Macas, Ecuador</p>
+    <div class="contact-bg"><img src="img/sangay-05.jpg" alt="" loading="lazy"></div>
+    <div class="contact-inner">
+      <p class="eyebrow">Contacto</p>
+      <h2>Hablemos de tu proyecto</h2>
+      <p>¿Tienes un proyecto de fotografía o producción visual? Escríbeme.</p>
+      <ul class="contact-list">
+        <li><strong>Correo:</strong> <span class="placeholder">[correo por completar]</span></li>
+        <li><strong>Teléfono / WhatsApp:</strong> <span class="placeholder">[teléfono por completar]</span></li>
+        <li><strong>Instagram:</strong> <span class="placeholder">[enlace de Instagram por completar]</span></li>
+        <li><strong>Behance:</strong> <span class="placeholder">[enlace de Behance por completar]</span></li>
+      </ul>
+      <p class="location">Macas, Ecuador</p>
+    </div>
   </section>
 </main>
 
 <footer>
-  <p>© <span id="year">2026</span> Cristopher Cardenas · Fotógrafo y productor audiovisual</p>
+  <p>© <span id="year">2026</span> Cristopher Cardenas · Fotógrafo y productor visual</p>
 </footer>
 
 <div class="lightbox" id="lightbox" hidden aria-modal="true" role="dialog">
