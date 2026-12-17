@@ -231,3 +231,63 @@ footer p{margin:0}
   .featured-frame{aspect-ratio:3/1}
   .featured-dots{margin-top:12px}
 }
+
+
+/* ===== Propuesta v3: tipografía, menos texto, portada a pantalla completa ===== */
+:root{--serif:"Crimson Text",Georgia,serif;--mono:"Space Mono",ui-monospace,Menlo,Consolas,monospace;--sans:var(--mono)}
+body{font-family:var(--serif);font-weight:400;font-size:1.08rem}
+h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:-.01em}
+.eyebrow,.nav nav a,.feature-kicker,.filters button,.filter,.btn,.contact-list strong,.location,footer p,.mosaic figcaption,.seg-body figcaption,.moon-grid figcaption,.lightbox figcaption,.about-sign{font-family:var(--mono)!important;font-style:normal!important;letter-spacing:.08em}
+.eyebrow{font-size:.68rem;letter-spacing:.22em}
+.mosaic figcaption,.seg-body figcaption,.moon-grid figcaption{font-size:.68rem;text-transform:uppercase;letter-spacing:.12em}
+.lightbox figcaption{font-size:.78rem!important;text-transform:uppercase}
+.hero-sub,.seg-sub,.lead,.about-text p:not(.eyebrow):not(.about-sign){font-family:var(--serif);font-style:italic}
+.seg-intro.single{max-width:640px;margin-bottom:44px}
+.seg-intro .lead,.contact .lead{font-size:clamp(1.25rem,1.9vw,1.6rem);line-height:1.4;color:#e6e1d8;margin:0 0 1rem}
+.sci,.cap-science{font-family:var(--mono)!important;font-style:normal!important;font-size:.74rem!important;line-height:1.6;color:#bdb6a9!important;border-left:2px solid var(--gold);padding:2px 0 2px 14px;margin:.4rem 0 0;letter-spacing:.02em}
+.sci-label,.cap-science em{display:block;font-style:normal;color:var(--gold);text-transform:uppercase;letter-spacing:.22em;font-size:.62rem;margin-bottom:.3rem}
+.seg-body{padding-top:64px;padding-bottom:80px}
+/* portada: fondo rotativo */
+.hero-slides{position:absolute;inset:0;z-index:0}
+.hero-slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%;opacity:0;transition:opacity 2.4s ease-in-out;transform:scale(1.02)}
+.hero-slide.is-active{opacity:1;animation:heroZoom 9s ease-out both}
+@keyframes heroZoom{from{transform:scale(1.06)}to{transform:scale(1.0)}}
+@media (prefers-reduced-motion:reduce){.hero-slide{transition:none}.hero-slide.is-active{animation:none}}
+.hero::after{z-index:1}
+.hero-content{z-index:2}
+/* novedades */
+.novedades{position:absolute;z-index:3;right:4vw;bottom:7vh;width:300px;background:rgba(13,14,16,.72);backdrop-filter:blur(8px);border:1px solid var(--line);display:flex;gap:12px;padding:10px;align-items:center}
+.novedades img{width:96px;height:96px;object-fit:cover;flex:none}
+.nov-label{font-family:var(--mono);font-size:.62rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin:0 0 .35rem}
+.nov-line{margin:0;font-size:.95rem;line-height:1.35;font-style:italic;color:#e6e1d8}
+/* instagram */
+.nav-ig{display:inline-flex;align-items:center;gap:6px}
+.ig-ico{vertical-align:-3px}
+.contact-list a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--gold)}
+/* imágenes a sangre */
+.bleed{margin:0;width:100%;height:88vh;min-height:420px;position:relative;overflow:hidden;cursor:zoom-in}
+.bleed img{width:100%;height:100%;object-fit:cover;display:block}
+.bleed figcaption{position:absolute;left:7vw;bottom:24px;font-family:var(--mono);font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.85)}
+/* mosaico con tamaños variados */
+.mosaic-3 figure:first-child{grid-column:span 2;grid-row:span 2}
+.mosaic-3 figure:first-child img{aspect-ratio:auto;height:100%}
+@media (max-width:900px){.novedades{position:relative;right:auto;bottom:auto;margin:0 6vw 6vh;width:auto}.hero{flex-direction:column;justify-content:flex-end;align-items:stretch}.bleed{height:62vh}.mosaic-3 figure:first-child{grid-column:auto;grid-row:auto}.nav-ig-txt{display:inline}}
+@media (min-width:901px){.nav-ig-txt{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
+.brand{font-family:var(--serif)!important;font-size:1.35rem;letter-spacing:.01em}
+
+/* ===== Lunas 2024 v3: banda negra, lunas grandes ===== */
+.lunas-v3{background:#000;color:#e9e6df;padding:clamp(70px,10vw,140px) clamp(16px,4vw,56px) clamp(60px,8vw,110px)}
+.lv-head{text-align:center;margin:0 auto clamp(40px,6vw,80px)}
+.lv-k{font-family:var(--mono);font-size:.7rem;letter-spacing:.32em;text-transform:uppercase;color:#8d8a84;margin:0 0 1rem}
+.lunas-v3 h2{font-family:var(--mono);font-weight:400;font-style:normal;font-size:clamp(2rem,5.4vw,4.4rem);letter-spacing:.18em;text-transform:uppercase;margin:0;color:#f4f1ea}
+.lv-sub{font-family:var(--serif);font-style:italic;font-size:clamp(1.05rem,1.6vw,1.3rem);color:#a9a59d;margin:.8rem 0 0}
+.lv-strip{list-style:none;margin:0 auto;padding:0;max-width:1500px;display:flex;flex-wrap:wrap;justify-content:center;--g:clamp(10px,1.6vw,26px);gap:var(--g)}
+.lv-strip li{margin:0;width:calc((100% - 3*var(--g))/4)}
+.lv{margin:0;cursor:zoom-in;position:relative}
+.lv img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;background:#000;transition:transform .8s ease,filter .8s ease;filter:brightness(.96)}
+.lv:hover img{transform:scale(1.03);filter:brightness(1.05)}
+.lv figcaption{font-family:var(--mono)!important;font-style:normal!important;font-size:.68rem!important;letter-spacing:.26em!important;text-transform:uppercase;color:#bdb8ae;margin-top:.75rem;display:flex;gap:.9em;align-items:baseline}
+.lv-n{color:var(--gold);letter-spacing:.1em}
+.lv-sci{font-family:var(--mono);font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:#6f6c66;text-align:center;margin:clamp(40px,5vw,70px) auto 0;max-width:60ch;line-height:1.9}
+@media (max-width:900px){.lv-strip li{width:calc((100% - 2*var(--g))/3)}}
+@media (max-width:560px){.lv-strip{--g:10px}.lv-strip li{width:calc((100% - var(--g))/2)}.lunas-v3 h2{letter-spacing:.12em}}
