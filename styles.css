@@ -291,3 +291,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:-.01em}
 .lv-sci{font-family:var(--mono);font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:#6f6c66;text-align:center;margin:clamp(40px,5vw,70px) auto 0;max-width:60ch;line-height:1.9}
 @media (max-width:900px){.lv-strip li{width:calc((100% - 2*var(--g))/3)}}
 @media (max-width:560px){.lv-strip{--g:10px}.lv-strip li{width:calc((100% - var(--g))/2)}.lunas-v3 h2{letter-spacing:.12em}}
+
+/* ===== Portada: solo el titular más pequeño (17 dic 2026) ===== */
+.hero h1{font-size:1.45rem!important;font-weight:400;line-height:1.25;max-width:none;text-shadow:0 1px 10px rgba(0,0,0,.6)}
+@media (max-width:900px){.hero h1{font-size:1.05rem!important}}
