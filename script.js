@@ -114,12 +114,11 @@
     var root=document.getElementById('heroSlides');
     if(!root) return;
     var slides=[].slice.call(root.querySelectorAll('.hero-slide'));
-    var reduce=window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    var cur=0, DELAY=6500;
+    var cur=0, DELAY=5500;
     function load(i){ var im=slides[i]; if(im && im.getAttribute('data-src')){ im.src=im.getAttribute('data-src'); im.removeAttribute('data-src'); } }
     function go(n){ n=n%slides.length; load(n); load((n+1)%slides.length); slides.forEach(function(s,k){ s.classList.toggle('is-active',k===n); }); cur=n; }
     load(1);
-    if(reduce || slides.length<2) return;
+    if(slides.length<2) return;
     var t=setInterval(function(){ if(!document.hidden) go(cur+1); }, DELAY);
   })();
 })();
