@@ -37,6 +37,11 @@ jobs:
             name=$(basename "$f" .b64)
             base64 -d "$f" > "video/$name"
           done
+          for f in _b64/video/*.mp4.b64.part1; do
+            base=$(basename "$f" .part1)
+            parts=$(ls "${f%.part1}".part* | sort -V)
+            cat $parts | base64 -d > "video/${base%.b64}"
+          done
           ls -la img video
       - name: Guardar archivos decodificados en main
         run: |
